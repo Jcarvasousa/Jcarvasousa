@@ -1,16 +1,15 @@
-## Hi there 👋
+# João Vitor Carvalho de Sousa
 
-<!--
-**Jcarvasousa/Jcarvasousa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Análise e Desenvolvimento de Sistemas (FIAP), com foco em back-end Java e Spring Boot. Hortolândia, SP.
 
-Here are some ideas to get you started:
+## Projeto em destaque: GestãoManutenção
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+CMMS (gestão de manutenção industrial) completo, no ar com dados fictícios.
+
+- **Demo:** https://frontend-gestao-manutencao.vercel.app (usuário `demo`, senha `demo123`)
+- **API:** [gestao-manutencao-api](https://github.com/Jcarvasousa/gestao-manutencao-api), Java 25, Spring Boot, PostgreSQL, 165 testes automatizados
+- **Front:** [frontend-gestao-manutencao](https://github.com/Jcarvasousa/frontend-gestao-manutencao), React, TypeScript, Tailwind
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/jo%C3%A3o-vitor-carvalho-de-sousa-1b24223b0)
