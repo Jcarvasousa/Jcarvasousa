@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:d3aa62&height=190&section=header&text=%3C%2F%3E%20Back-end%20Developer&fontSize=44&fontColor=f2f2ee&fontAlignY=40&desc=Jo%C3%A3o%20Vitor%20Carvalho%20de%20Sousa&descSize=20&descColor=d3aa62&descAlignY=64" width="100%" alt="Back-end Developer, João Vitor Carvalho de Sousa" />
+<img src="assets/header.png" width="100%" alt="Back-end Developer, João Vitor Carvalho de Sousa" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=D3AA62&center=true&vCenter=true&width=560&lines=Java%2C+Python+e+SQL;Requisitos%2C+regras+de+neg%C3%B3cio+e+IA+no+processo;Aprendendo+na+pr%C3%A1tica" alt="Java, Python e SQL" />
 
@@ -27,9 +27,7 @@ Aprendo na prática: levanto requisitos e regras de negócio com quem usa o sist
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,python,postgres,git,github&theme=dark" alt="Java, Python, PostgreSQL, Git, GitHub" />
-
-**Java · Python · SQL · PostgreSQL · Git · GitHub**
+<img src="https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=ED8B00" alt="Java" /> <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" /> <img src="https://img.shields.io/badge/SQL-000000?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGVsbGlwc2UgY3g9IjEyIiBjeT0iNSIgcng9IjgiIHJ5PSIzIiBmaWxsPSJub25lIiBzdHJva2U9IiNkM2FhNjIiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik00IDV2MTRjMCAxLjcgMy42IDMgOCAzczgtMS4zIDgtM1Y1TTQgMTJjMCAxLjcgMy42IDMgOCAzczgtMS4zIDgtMyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZDNhYTYyIiBzdHJva2Utd2lkdGg9IjIiLz48L3N2Zz4%3D" alt="SQL" /> <img src="https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
 
 </div>
 
@@ -57,4 +55,3 @@ Sistema de registro e gestão de manutenção industrial, com controle de estoqu
 
 [jvc.carvalho14@gmail.com](mailto:jvc.carvalho14@gmail.com) · [github.com/Jcarvasousa](https://github.com/Jcarvasousa) · [LinkedIn](https://www.linkedin.com/in/jo%C3%A3o-vitor-carvalho-de-sousa-1b24223b0)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:d3aa62&height=90&section=footer" width="100%" alt="" />
