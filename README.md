@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=D3AA62&center=true&vCenter=true&width=560&lines=Java%2C+Python+e+SQL;Requisitos%2C+regras+de+neg%C3%B3cio+e+IA+no+processo;Aprendendo+na+pr%C3%A1tica" alt="Java, Python e SQL" />
 
-[![Site](https://img.shields.io/badge/jcarvasousa.vercel.app-d3aa62?style=for-the-badge&logo=vercel&logoColor=black)](https://jcarvasousa.vercel.app)
+[![Site](https://img.shields.io/badge/jcarvasousa.dev-d3aa62?style=for-the-badge&logo=vercel&logoColor=black)](https://jcarvasousa.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=d3aa62)](https://www.linkedin.com/in/jo%C3%A3o-vitor-carvalho-de-sousa-1b24223b0)
 [![E-mail](https://img.shields.io/badge/E--mail-000000?style=for-the-badge&logo=gmail&logoColor=d3aa62)](mailto:jvc.carvalho14@gmail.com)
 
