@@ -45,7 +45,7 @@ Organizador pessoal (PWA para celular) com um agente de IA que avisa sem ser cha
 
 **Stack:** Python, FastAPI, SQLAlchemy, PostgreSQL, APScheduler, Gemini, Telegram Bot API e IMAP, rodando 24 h no Railway.
 
-[![Site](https://img.shields.io/badge/Ver%20no%20site-d3aa62?style=for-the-badge&logo=vercel&logoColor=black)](https://jcarvasousa.dev)
+[![Portfólio](https://img.shields.io/badge/Ver%20no%20portf%C3%B3lio-d3aa62?style=for-the-badge&logo=vercel&logoColor=black)](https://jcarvasousa.dev)
 [![Código](https://img.shields.io/badge/C%C3%B3digo-GitHub-000000?style=for-the-badge&logo=github&logoColor=d3aa62)](https://github.com/Jcarvasousa/agenda-agente)
 
 ### GestãoManutenção
