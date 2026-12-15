@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/header.png" width="100%" alt="Back-end Developer, João Vitor Carvalho de Sousa" />
+<img src="assets/header.png" width="100%" alt="AI Engineering, João Vitor Carvalho de Sousa" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=D3AA62&center=true&vCenter=true&width=560&lines=Java%2C+Python+e+SQL;Requisitos%2C+regras+de+neg%C3%B3cio+e+IA+no+processo;Aprendendo+na+pr%C3%A1tica" alt="Java, Python e SQL" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=D3AA62&center=true&vCenter=true&width=560&lines=Agentes+de+IA%2C+Python+e+Java;Requisitos%2C+regras+de+neg%C3%B3cio+e+IA+no+processo;Aprendendo+na+pr%C3%A1tica" alt="Agentes de IA, Python e Java" />
 
 [![Site](https://img.shields.io/badge/jcarvasousa.dev-d3aa62?style=for-the-badge&logo=vercel&logoColor=black)](https://jcarvasousa.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=d3aa62)](https://www.linkedin.com/in/jo%C3%A3o-vitor-carvalho-de-sousa-1b24223b0)
@@ -32,6 +32,21 @@ Aprendo na prática: levanto requisitos e regras de negócio com quem usa o sist
 </div>
 
 ## Projetos
+
+### Agenda com Agente
+
+Organizador pessoal (PWA para celular) com um agente de IA que avisa sem ser chamado. Você agenda por texto, voz ou Telegram, e o agente também sugere compromissos que encontra no seu e-mail. Ele só age com a sua aprovação.
+
+- Agenda por conversa (app e Telegram), com chamada de ferramentas (*tool calling*)
+- Avisos às 06:00 (dia), 06:30 (manhã), 13:00 (tarde) e 18:00 (noite), e lembrete 1h30 antes de compromissos com horário
+- Lê o Gmail em modo somente leitura e propõe só o que exige comparecer ou entregar; o e-mail é tratado como dado não confiável
+- O código decide e o modelo sugere: valida datas, recusa passado e não cria evento em conflito sem confirmação
+- Troca para um modelo reserva quando o principal falha; 66 testes automatizados
+
+**Stack:** Python, FastAPI, SQLAlchemy, PostgreSQL, APScheduler, Gemini, Telegram Bot API e IMAP, rodando 24 h no Railway.
+
+[![Site](https://img.shields.io/badge/Ver%20no%20site-d3aa62?style=for-the-badge&logo=vercel&logoColor=black)](https://jcarvasousa.dev)
+[![Código](https://img.shields.io/badge/C%C3%B3digo-GitHub-000000?style=for-the-badge&logo=github&logoColor=d3aa62)](https://github.com/Jcarvasousa/agenda-agente)
 
 ### GestãoManutenção
 
